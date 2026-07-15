@@ -9,8 +9,6 @@ package:
 source:
   url: https://github.com/cvmfs-contrib/python-cvmfsutils/archive/v${{ version }}.tar.gz
   sha256: 10a0b9027645d26aa864d9a2ee5b65e49678e6c27c697cb376f4cab5faa50223
-  patches:
-    - 40.patch
 
 build:
   noarch: python
