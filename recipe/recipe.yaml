@@ -1,5 +1,5 @@
 context:
-  version: "0.5.0"
+  version: "0.6.0"
   python_min: "3.9"
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/cvmfs-contrib/python-cvmfsutils/archive/v${{ version }}.tar.gz
-  sha256: dece682debfdbb4e5eb0a0c7a22b28dcc97fc0846bc0c8c7715ed7d17f979a5e
+  sha256: 10a0b9027645d26aa864d9a2ee5b65e49678e6c27c697cb376f4cab5faa50223
   patches:
     - 40.patch
 
